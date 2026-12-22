@@ -53,8 +53,6 @@
   </table>
 </div>
 
-> *Tip: podés grabar un GIF corto mostrando el flujo (buscar → elegir episodio → reproducir) y ponerlo arriba de la tabla con `<img src="screenshots/demo.gif" width="260" />`.*
-
 ---
 
 ## Fuentes
