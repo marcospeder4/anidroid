@@ -47,7 +47,7 @@
       </td>
       <td align="center">
         <img src="screenshots/player.png" alt="Reproductor" width="220" /><br />
-        <sub><b>Reproductor y subtítulos</b></sub>
+        <sub><b>Reproductor</b></sub>
       </td>
     </tr>
   </table>
